@@ -1,3 +1,13 @@
+# [2.0.0](https://github.com/GaudiumX/word-game/compare/v1.1.0...v2.0.0) (2026-11-30)
+
+
+* feat!: completely changed the app ([537f279](https://github.com/GaudiumX/word-game/commit/537f2790efc55eb26538a0b124e7ca09a77f84f1))
+
+
+### BREAKING CHANGES
+
+* this is a test to trigger the major version bump
+
 # [1.1.0](https://github.com/GaudiumX/word-game/compare/v1.0.0...v1.1.0) (2026-11-30)
 
 
