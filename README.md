@@ -20,6 +20,6 @@ The game tracks guessed letters, remaining lives, and displays the masked word.
 3. Open a terminal in the project folder.
 4. Run the game:
 
-## Minor Release Test
+## Major Release Test
 ```bash
 python main.py
